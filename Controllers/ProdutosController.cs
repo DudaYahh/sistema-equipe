@@ -34,7 +34,7 @@ public class ProdutosController : Controller
 
         _context.Add(produto);
         await _context.SaveChangesAsync();
-        TempData["msg"] = "Produto cadastrado com sucesso.";
+        TempData["msg"] = "Cadastro realizado (Dev B).";
         return RedirectToAction(nameof(Index));
     }
 
