@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Sistema Equipe</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; }
+        nav { background: #1f3a5f; padding: 12px 24px; }
+        nav a { color: #fff; margin-right: 16px; text-decoration: none; }
+        main { padding: 24px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        .msg { background: #e6f4ea; padding: 8px 12px; margin-bottom: 12px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a asp-controller="Home" asp-action="Index">Início</a>
+        <a asp-controller="Produtos" asp-action="Index">Produtos</a>
+    </nav>
+    <main>@RenderBody()</main>
+</body>
+</html>

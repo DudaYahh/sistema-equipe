@@ -1,0 +1,12 @@
+## Visual Studio / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+publish/
+## Segredos: nunca versionar
+appsettings.Production.json
+appsettings.Development.json
+secrets.json
